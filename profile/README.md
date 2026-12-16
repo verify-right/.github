@@ -25,6 +25,7 @@ General purpose mathematical foundations:
 - https://github.com/verify-right/agda-coding-theory - error-correcting codes and decoding
 - https://github.com/verify-right/agda-finite-fourier - DFT, NTT, Walsh transforms
 - https://github.com/verify-right/agda-number-theory - number theory and modular arithmetic
+- https://github.com/verify-right/agda-tensor-geometry - arithmetic tensor geometry
 - https://github.com/verify-right/agda-math - general constructive mathematics
 
 Cryptography targets:
@@ -39,7 +40,7 @@ Repos PQC:
 - ML-DSA - FIPS 204: https://github.com/verify-right/agda-ml-dsa
 - SLH-DSA - FIPS 205: https://github.com/verify-right/agda-hqc
 - FN-DSA - FIPS 206: https://github.com/verify-right/agda-falcon
-- NIST SP 800-208: TODO XMSS 
+- NIST SP 800-208: https://github.com/verify-right/agda-hash-signatures
 
 Other cryptography:
 - https://github.com/verify-right/agda-lattice-commitments - lattice-based commitments
