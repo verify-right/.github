@@ -26,7 +26,7 @@ branches: `develop` (AI readable, not ready for humans yet); `main` (human revie
 ## Formal verification for defensive cryptography
 
 Zero-knowledge (ZK):
-- https://github.com/verify-right/agda-nightstream
+- https://github.com/verify-right/agda-nightstream - [LFDT Decentralized Trust]([https://github.com/LFDT-Nightstream](https://github.com/LFDT-Nightstream/Nightstream))
 - https://github.com/verify-right/agda-smallwood
 - https://github.com/verify-right/agda-sumcheck
 - https://github.com/verify-right/agda-lattice-commitments
