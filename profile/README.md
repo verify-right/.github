@@ -1,58 +1,57 @@
 # Verify right
 
-Formal verification `strengthening cryptography defensive` progress and `formal verification of software`.  
-Use `constructive mathematics` and `best software development practices` (refactoring, FP, agile) to build `elegant`, `reusable`, `easy to understand by humans` and AI mathematics.  
-For every result, we aim to reference prior research and acknowledge the giants on whose shoulders we stand.
+> Let's make software right (reliable, secure, based on good models), mathematics understandable; AI works for not against us.
 
-Results are mined from large AI-assisted Lean developments including: [FLT](https://github.com/ImperialCollegeLondon/FLT), [flt-regular](https://github.com/leanprover-community/flt-regular)
-[openai/math](https://github.com/openai/math), [anthropics/formal-math](https://github.com/anthropics/formal-math),
-[google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers),
-[facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean/),
-[GRH](https://github.com/lsernau/grh-lean), [riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis),
-[google-deepmind/superhuman](https://github.com/google-deepmind/superhuman).
-  
-and Lean libraries based on from them: [TauCeti](https://github.com/TauCetiProject/TauCeti).
-also [mathlib4](https://github.com/leanprover-community/mathlib4) and specialized: [PrimeNumberTheoremAnd](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd), [ArkLib](https://github.com/Verified-zkEVM/ArkLib),
-[CompPoly](https://github.com/Verified-zkEVM/CompPoly)
-[Stat-Lean](https://github.com/StatLean/Stat-Lean), [LeanInfoTheory](https://github.com/serhatemrecoban/LeanInfoTheory),
-[PQSB](https://github.com/EspressoSystems/PQSB/tree/main/pqsb-lean), [arlib](https://github.com/meelgroup/arlib), [AddCombi](https://github.com/leanprover-community/add-combi)
+Results from large AI generated & assisted proofs (math AI slop) are mined, into `human friendly`, [`elegant`](https://www.youtube.com/watch?v=n2CBSNAVHVg), `constructive` proofs ([more `general`](https://martinescardo.github.io/HoTT-UF-in-Agda-Lecture-Notes/HoTT-UF-Agda.html#introduction); [easier to `understand`](https://www.youtube.com/watch?v=bNG53SA4n48); easy to `run` as programs not just typecheck!; easy [to refactor](https://refactoring.com/catalog/)). Attribute previous work to `acknowledge` the giants on whose shoulders we stand and people taking time to explain [`beauty of mathematics`](https://www.youtube.com/c/3blue1brown).
 
-Reusable and applicable to cryptography fragments are translated and improved into constructive proofs in Agda:
+Focus on supporting `formal verification` software based on mathematical models ([typed FP languages](https://plfa.github.io/#part-2-programming-language-foundations); right [models for concurrency](https://www.youtube.com/watch?v=IT8W9bL-tXM); distributed systems) and `defensive cryptography`. You [can formally verify the popular languages, but it is hard](https://www.youtube.com/watch?v=Awsv0BlJgbo), modern software design was not [design or correctness](https://www.youtube.com/watch?v=xcB_LF3cdqw) - [vulnerabilities reported in such amounts that, it is near impossible to process](https://www.cybersecuritydive.com/news/nist-national-vulnerability-database/712826/), [cyberattacks surges](https://www.google.com/search?q=cybersecurity+attacks+increasing), overwhelm OS software maintainers, and cybersecurity professionals, using AI to attack is cheaper and [time to exploit is near zero](https://zerodayclock.com/).
 
-General purpose mathematical foundations:
+Feel free to use (Apache 2.0), contribute (just make it clear if audience is AI or human) and [give back](https://github.com/97-things/97-things-every-programmer-should-know/blob/master/en/thing_08/README.md) - if we collectively work to strengthen cryptography, formal verification, right way to create software (based on mathematical models, not ad-hoc) - we can make software AI and quantum secure collectively, everywhere, rather than fighting in isolation against swarms of attackers.
+
+
+## Conventions
+branches: `develop` (AI readable, not ready for humans yet); `main` (human reviewed, explained)
+
+## Mathematics focused on human understanding (human review, tutorials, programs)
+
+- https://github.com/verify-right/agda-tensor-geometry - arithmetic tensor geometry
 - https://github.com/verify-right/agda-probability - finite probability, sampling, security bounds
 - https://github.com/verify-right/agda-polynomial-algebra - polynomial algebra, interpolation
 - https://github.com/verify-right/agda-coding-theory - error-correcting codes and decoding
 - https://github.com/verify-right/agda-finite-fourier - DFT, NTT, Walsh transforms
 - https://github.com/verify-right/agda-number-theory - number theory and modular arithmetic
-- https://github.com/verify-right/agda-tensor-geometry - arithmetic tensor geometry
-- https://github.com/verify-right/agda-math - general constructive mathematics
+- https://github.com/verify-right/agda-linear-algebra - vectors, matrices and systems of equations (Gaussian elimination, determinants, rank, kernels, tensors)
+- https://github.com/verify-right/agda-math - constructive mathematics not integrated yet
 
-Cryptography targets:
+## Formal verification for defensive cryptography
 
-Agda ZK:
+Zero-knowledge (ZK):
 - https://github.com/verify-right/agda-nightstream
 - https://github.com/verify-right/agda-smallwood
 - https://github.com/verify-right/agda-sumcheck
+- https://github.com/verify-right/agda-lattice-commitments
+  
+Post quantum/post AI cryptography ([PQC](https://csrc.nist.gov/projects/post-quantum-cryptography)):
+- ML-KEM (Kyber) - FIPS 203: https://github.com/verify-right/agda-ml-kem
+- ML-DSA (Dilithium) - FIPS 204: https://github.com/verify-right/agda-ml-dsa
+- SLH-DSA (SPHINCS+) - FIPS 205: https://github.com/verify-right/agda-hqc
+- FN-DSA (Falcon) - FIPS 206: https://github.com/verify-right/agda-falcon
+- HQC: https://github.com/verify-right/agda-hqc
+- XMSS and LMS - NIST SP 800-208: https://github.com/verify-right/agda-hash-signatures
 
-Repos PQC:
-- ML-KEM - FIPS 203: https://github.com/verify-right/agda-ml-kem
-- ML-DSA - FIPS 204: https://github.com/verify-right/agda-ml-dsa
-- SLH-DSA - FIPS 205: https://github.com/verify-right/agda-hqc
-- FN-DSA - FIPS 206: https://github.com/verify-right/agda-falcon
-- NIST SP 800-208: https://github.com/verify-right/agda-hash-signatures
+Fully Homomorphic Encryption (FHE):
+- https://github.com/verify-right/agda-fhe
 
-Other cryptography:
-- https://github.com/verify-right/agda-lattice-commitments - lattice-based commitments
-- https://github.com/verify-right/agda-fhe - fully Homomorphic Encryption
-
-Quantum computing correctness:
-- QEC: https://github.com/verify-right/agda-qec
-
-Tools to extract proofs into software
+## Tools translating proofs to software:
 - https://github.com/verify-right/agda2scala
+
+## Formal verification hardening software
 
 Verified web apps templates:
 - https://github.com/verify-right/verified-web-app
 
-All developments released on Apache 2.0 feel free to use and contribute. Let's make mathematics works for us, not against us!
+## Formal verification ensuring quantum computing correctness
+- QEC: https://github.com/verify-right/agda-qec
+
+## Software supporting understanding of mathematics
+- https://github.com/dancewithheart/modern-cryptography-kata
