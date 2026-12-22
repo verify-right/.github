@@ -14,14 +14,16 @@ branches: `develop` (AI readable, not ready for humans yet); `main` (human revie
 
 ## Mathematics focused on human understanding (human review, tutorials, programs)
 
-- https://github.com/verify-right/agda-tensor-geometry - arithmetic tensor geometry
-- https://github.com/verify-right/agda-probability - finite probability, sampling, security bounds
-- https://github.com/verify-right/agda-polynomial-algebra - polynomial algebra, interpolation
-- https://github.com/verify-right/agda-coding-theory - error-correcting codes and decoding
-- https://github.com/verify-right/agda-finite-fourier - DFT, NTT, Walsh transforms
-- https://github.com/verify-right/agda-number-theory - number theory and modular arithmetic
-- https://github.com/verify-right/agda-linear-algebra - vectors, matrices and systems of equations (Gaussian elimination, determinants, rank, kernels, tensors)
-- https://github.com/verify-right/agda-math - constructive mathematics not integrated yet
+| AI created | Human reviewed | Content |
+|---|---|---|
+| [agda-tensor-geometry#ai](https://github.com/verify-right/agda-tensor-geometry/tree/develop) | [agda-tensor-geometry](https://github.com/verify-right/agda-tensor-geometry/tree/main) | Arithmetic tensor geometry |
+| [agda-probability#ai](https://github.com/verify-right/agda-probability/tree/develop) | [agda-probability](https://github.com/verify-right/agda-probability/tree/main) | Finite probability, sampling, security bounds |
+| [agda-polynomial-algebra#ai](https://github.com/verify-right/agda-polynomial-algebra/tree/develop) | [agda-polynomial-algebra](https://github.com/verify-right/agda-polynomial-algebra/tree/main) | Polynomial algebra, interpolation |
+| [agda-coding-theory#ai](https://github.com/verify-right/agda-coding-theory/tree/develop) | [agda-coding-theory](https://github.com/verify-right/agda-coding-theory/tree/main) | Error-correcting codes and decoding |
+| [agda-finite-fourier#ai](https://github.com/verify-right/agda-finite-fourier/tree/develop) | [agda-finite-fourier](https://github.com/verify-right/agda-finite-fourier/tree/main) | DFT, NTT, Walsh transforms |
+| [agda-number-theory#ai](https://github.com/verify-right/agda-number-theory/tree/develop) | [agda-linear-algebra](https://github.com/verify-right/agda-linear-algebra/tree/main) | Number theory and modular arithmetic |
+| [agda-linear-algebra#ai](https://github.com/verify-right/agda-linear-algebra/tree/develop) | [agda-linear-algebra](https://github.com/verify-right/agda-linear-algebra/tree/main) | Vectors, matrices, Gaussian elimination, determinants, rank, kernels, tensors |
+| [agda-math#ai](https://github.com/verify-right/agda-math/tree/develop) | - | constructive mathematics not yet integrated |
 
 ## Formal verification for defensive cryptography
 
