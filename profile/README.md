@@ -23,7 +23,10 @@ branches: `develop` (AI readable, not ready for humans yet); `main` (human revie
 | [agda-finite-fourier#ai](https://github.com/verify-right/agda-finite-fourier/tree/develop) | [agda-finite-fourier](https://github.com/verify-right/agda-finite-fourier/tree/main) | DFT, NTT, Walsh transforms |
 | [agda-number-theory#ai](https://github.com/verify-right/agda-number-theory/tree/develop) | [agda-linear-algebra](https://github.com/verify-right/agda-linear-algebra/tree/main) | Number theory and modular arithmetic |
 | [agda-linear-algebra#ai](https://github.com/verify-right/agda-linear-algebra/tree/develop) | [agda-linear-algebra](https://github.com/verify-right/agda-linear-algebra/tree/main) | Vectors, matrices, Gaussian elimination, determinants, rank, kernels, tensors |
+| [agda-combinatorics#ai](https://github.com/verify-right/agda-combinatorics/tree/develop) | - | combinatorics |
 | [agda-math#ai](https://github.com/verify-right/agda-math/tree/develop) | - | constructive mathematics not yet integrated |
+
+Public
 
 ## Formal verification for defensive cryptography
 
