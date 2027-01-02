@@ -27,7 +27,24 @@ branches: `develop` (AI readable, not ready for humans yet); `main` (human revie
 | [agda-module-theory#ai](https://github.com/verify-right/agda-module-theory/tree/develop) | - | modules theory |
 | [agda-math#ai](https://github.com/verify-right/agda-math/tree/develop) | - | constructive mathematics not yet integrated |
 
-Public
+## Translated results - for AI consumption (not reviewed yet)
+
+https://github.com/verify-right/agda-tensor-geometry/tree/develop
+
+- Constructive Strassen preorder, tensor restrictions and finite separation certificates
+- Multiplicative catalysts and asymptotic tensor comparison
+- Arithmetic tensor geometry: adelic inequalities, Smith-minor bounds and valuation profiles
+- Finite Gaussian response bounds, frame invariance and weighted matrix-product estimates
+- Harder–Narasimhan filtrations and slope inequalities
+- Standard basis theorem for integral Specht modules, including Garnir straightening and independence
+
+https://github.com/verify-right/agda-curves/tree/develop
+
+- Hasse–Weil bound for odd-degree hyperelliptic curves over prime fields, for arbitrary genus parameter:  (N-q-1)^2 <= 4g^2q
+- Constructive Bombieri–Stepanov point-counting bounds.
+- Pole semigroups and explicit dimension formulas.
+- Projective-line zeta function and Euler product.
+- Conditional zeta rationality and Riemann–Roch infrastructure.
 
 ## Formal verification for defensive cryptography
 
